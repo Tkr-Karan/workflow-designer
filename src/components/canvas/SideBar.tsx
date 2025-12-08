@@ -63,7 +63,6 @@ const Sidebar = () => {
           </div>
         ))}
       </div>
-      ={" "}
       <div
         className={`flex gap-2 items-center mt-auto p-4 bg-gray-100 rounded text-xs font-bold text-emerald-800 ${
           isCollapsed ? "justify-center" : ""
